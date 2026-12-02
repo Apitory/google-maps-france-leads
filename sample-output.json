@@ -1,0 +1,17 @@
+{
+  "name": "Cabinet dentaire de l’Avenue",
+  "category": "Cabinet dentaire",
+  "address": "139 Av. de France, 75013 Paris",
+  "rating": 4.8,
+  "reviewsCount": null,
+  "contactFound": true,
+  "_contact": {
+    "emails": [],
+    "phones": [
+      "+33188334941",
+      "0188334941",
+      "+33188334940",
+      "0188334940"
+    ]
+  }
+}
