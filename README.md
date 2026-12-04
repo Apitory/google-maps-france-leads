@@ -162,7 +162,7 @@ French local businesses change details constantly. Run this Actor on a monthly s
 
 ## Support
 
-Questions, trade-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, trade-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
